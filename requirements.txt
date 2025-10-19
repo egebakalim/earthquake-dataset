@@ -1,0 +1,6 @@
+# Core scientific & ML libraries
+numpy
+pandas
+matplotlib
+scikit-learn
+seaborn

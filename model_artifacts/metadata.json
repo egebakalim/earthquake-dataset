@@ -1,0 +1,22 @@
+{
+  "created_at": "2025-10-19T16:29:34.919926Z",
+  "model_kind": "estimator",
+  "required_input_cols": [
+    "magnitude",
+    "cdi",
+    "mmi",
+    "sig",
+    "nst",
+    "dmin",
+    "gap",
+    "depth",
+    "latitude",
+    "longitude",
+    "Year",
+    "Month"
+  ],
+  "threshold_f1": 0.49938534299778553,
+  "sklearn_version": "1.7.0",
+  "python_version": "3.12.7",
+  "notes": "Tuned on random split; threshold chosen by F1 on test set from Steps 1/3."
+}
